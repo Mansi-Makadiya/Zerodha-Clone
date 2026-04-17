@@ -1,0 +1,90 @@
+/* Full page center */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f5f7fb;
+}
+
+/* Container */
+.form_container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 30px 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Heading */
+.form_container h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Input groups */
+.form_container form div {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+/* Labels */
+.form_container label {
+  font-size: 14px;
+  color: #555;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Inputs */
+.form_container input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form_container input:focus {
+  border-color: #387ed1;
+  box-shadow: 0 0 5px rgba(56, 126, 209, 0.2);
+}
+
+/* Button */
+.form_container button {
+  width: 100%;
+  padding: 10px;
+  background: #387ed1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form_container button:hover {
+  background: #2f6bb3;
+}
+
+/* Bottom text */
+.form_container span {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Link */
+.form_container a {
+  color: #387ed1;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.form_container a:hover {
+  text-decoration: underline;
+}

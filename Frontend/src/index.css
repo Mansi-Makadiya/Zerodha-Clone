@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.my-btn{
+  width: 20%;
+  margin: 0 auto;
+  
+}
+
+.nav-item {
+  margin-right: 40px;
+}
+
+.footer-link a 
+{
+  text-decoration: none;
+  color: black;
+  opacity: 0.5;
+  margin-bottom: 5px;
+   display: block;
+}
+
+.lastSec a {
+  color: black !important;
+  opacity: 1 !important;
+}
+
+#support-hero{
+  background-color: rgb(56, 126, 209);
+  color: white;
+}
+
+#support-wraper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 100px;
+}
+
+#support-hero a {
+  color: white;
+}
+
+#support-hero input {
+  padding: 12px 20px;
+  width: 90%;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+}
+
+#support-hero .row {
+  padding: 50px 100px;
+}
+
+#support-hero a {
+  color: white;
+  margin-right: 15px;
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+#support-hero ol {
+  padding-left: 20px;
+}
+
+#support-hero li {
+  margin-bottom: 10px;
+}
+
