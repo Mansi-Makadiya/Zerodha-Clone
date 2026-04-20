@@ -12,10 +12,11 @@ module.exports.Signup = async (req, res, next) => {
     const user = await User.create({ email, password, username, createdAt });
     const token = createSecretToken(user._id);
     res.cookie("token", token, {
-      withCredentials: true,
-      httpOnly: false,
-      sameSite: "lax",
-    });
+  httpOnly: true,
+  secure: true,
+  sameSite: "none",
+});
+
     res
       .status(201)
       .json({ message: "User signed in successfully", success: true, user });
@@ -41,10 +42,11 @@ module.exports.Login = async (req, res, next) => {
     }
      const token = createSecretToken(user._id);
      res.cookie("token", token, {
-       withCredentials: true,
-       httpOnly: false,
-       sameSite: "lax",
-     });
+  httpOnly: true,
+  secure: true,
+  sameSite: "none",
+});
+
      res.status(201).json({ message: "User logged in successfully", success: true });
      
   } catch (error) {
@@ -56,9 +58,11 @@ module.exports.Logout = async (req, res) => {
   
   try {
     res.clearCookie("token", {
-      httpOnly: true,
-      sameSite: "lax",
-    });
+  httpOnly: true,
+  secure: true,
+  sameSite: "none",
+});
+
 
     return res.status(200).json({
       success: true,
