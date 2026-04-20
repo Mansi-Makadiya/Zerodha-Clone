@@ -14,6 +14,8 @@ import { useEffect } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 
+const API_URL = process.env.REACT_APP_API_URL;
+const FRONTEND_URL = process.env.REACT_APP_FRONTEND_URL;
 
 const Dashboard = () => {
 
@@ -23,17 +25,17 @@ const Dashboard = () => {
   const verifyUser = async () => {
     try {
       const { data } = await axios.post(
-        "http://localhost:3002",
+        `${API_URL}`,
         {},
         { withCredentials: true }
       );
 
       if (!data.status) {
-        window.location.href = "http://localhost:3000/login";
+        window.location.href = `${FRONTEND_URL}/login`;
       }
     } catch (error) {
       console.log(error);
-      window.location.href = "http://localhost:3000/login";
+      window.location.href = `${FRONTEND_URL}/login`;
     }
   };
 

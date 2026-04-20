@@ -7,6 +7,10 @@ import GeneralContext from "./GeneralContext";
 import "./BuyActionWindow.css";
 import axios from 'axios';
 
+const API_URL = process.env.REACT_APP_API_URL;
+const FRONTEND_URL = process.env.REACT_APP_FRONTEND_URL;
+
+
 const BuyActionWindow = ({ uid }) => {
   console.log("Buy UID RECEIVED:", uid);
   const [stockQuantity , setStockQuantity] = useState(1);
@@ -15,7 +19,7 @@ const BuyActionWindow = ({ uid }) => {
   const handleBuyClick = () => {
    
     
-    axios.post('http://localhost:3002/newOrder', {
+    axios.post(`${API_URL}/newOrder`, {
         name: uid,
         qty: Number(stockQuantity),
         price: Number(stockPrice),

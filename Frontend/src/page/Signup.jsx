@@ -4,6 +4,10 @@ import axios from "axios";
 import { ToastContainer, toast } from "react-toastify";
 import "./page.css";
 
+const API_URL = process.env.REACT_APP_API_URL;
+const DASHBOARD_URL = process.env.REACT_APP_DASHBOARD_URL;
+
+
 const Signup = () => {
   const navigate = useNavigate();
 
@@ -43,7 +47,7 @@ const Signup = () => {
     try {
       //send data to backend
       const { data } = await axios.post(
-        "http://localhost:3002/signup",
+        `${API_URL}/signup`,
         {
           ...inputValue,
         },
@@ -57,7 +61,7 @@ const Signup = () => {
         localStorage.setItem("token", token);
         handleSuccess(message);
         setTimeout(() => {
-           window.location.href = "http://localhost:3001";
+           window.location.href = DASHBOARD_URL;
         }, 1000);
       } else {
         handleError(message);

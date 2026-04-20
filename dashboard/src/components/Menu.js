@@ -3,6 +3,10 @@ import {Link} from "react-router-dom";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 
+const API_URL = process.env.REACT_APP_API_URL;
+const FRONTEND_URL = process.env.REACT_APP_FRONTEND_URL;
+
+
 const Menu = () => {
 
   const [ selectedMenu , setSelectedMenu ] = useState(0);
@@ -15,12 +19,12 @@ const Menu = () => {
     try {
       await axios.post(
         
-        "http://localhost:3002/logout",
+        `${API_URL}/logout`,
         {},
         { withCredentials: true }
       );
 
-      window.location.href = "http://localhost:3000/login";
+      window.location.href = `${FRONTEND_URL}/login`;
     } catch (error) {
       console.log(error);
     }

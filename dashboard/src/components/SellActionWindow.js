@@ -7,6 +7,10 @@ import GeneralContext from "./GeneralContext";
 import "./SellActionWindow.css";
 import axios from 'axios';
 
+const API_URL = process.env.REACT_APP_API_URL;
+const FRONTEND_URL = process.env.REACT_APP_FRONTEND_URL;
+
+
 
 const SellActionWindow = ({uid}) => {
     console.log("SELL UID RECEIVED:", uid);
@@ -16,7 +20,7 @@ const SellActionWindow = ({uid}) => {
     
     const handleSellClick = async() => {
         
-            await axios.post('http://localhost:3002/newOrder', {
+            await axios.post(`${API_URL}/newOrder`, {
             name: uid,
             qty: Number(stockQuantity),
             price: Number(stockPrice),
